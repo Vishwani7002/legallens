@@ -10,8 +10,6 @@
 ![Formats](https://img.shields.io/badge/Supports-PDF%20%7C%20DOCX%20%7C%20TXT-orange)
 ![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
 
-[Features](#-features) · [Quick Start](#-quick-start) · [How It Works](#-how-it-works) · [API](#-api) · [Samples](#-sample-documents) · [Roadmap](#-roadmap)
-
 </div>
 
 ---
@@ -22,8 +20,6 @@
 employment agreement or rental document, and LegalLens explains it in simple language, highlights the important and
 risky parts, and answers your questions **using only what is written in the document**, with the exact page and
 section shown as proof.
-
-> ⚠️ **LegalLens is not legal advice.** It helps you understand a document; consult a qualified lawyer before signing.
 
 ## ✨ Features
 
@@ -38,19 +34,6 @@ section shown as proof.
 | 🔄 | **Compare documents** | Sentence-level diff with highlighted word changes, changed amounts and dates, clause and risk differences |
 | 📂 | **Multi-format** | Upload PDF, DOCX or TXT |
 
-## 🚀 Quick Start
-
-**Requirements:** Python 3.10 or newer.
-
-### ⚡ One-click start
-
-| System | Command |
-|---|---|
-| 🪟 Windows | Double-click **`run.bat`** |
-| 🍎 Mac / 🐧 Linux | `./run.sh` |
-
-Then open **http://localhost:8000**.
-
 ### 🛠️ Manual setup
 
 ```bash
@@ -63,23 +46,6 @@ pip install -r requirements.txt
 
 # 3. Start the server
 uvicorn app.main:app --reload
-```
-
-### 🔌 Optional upgrades
-
-| Upgrade | Command | Benefit |
-|---|---|---|
-| 🧠 Better entity detection | `python -m spacy download en_core_web_sm` | Finds people, organizations, places, laws |
-| 🤖 AI-written answers & summaries | `export ANTHROPIC_API_KEY=your-key` (Windows PowerShell: `$env:ANTHROPIC_API_KEY="your-key"`) | Natural-language answers that cite the document |
-| 🔎 Semantic search | `pip install sentence-transformers` | Understands meaning, not just keywords |
-
-> The app works without any of these. It falls back to keyword (TF-IDF) search and extractive answers.
-
-### ✅ Run the tests
-
-```bash
-pip install pytest httpx
-pytest -q
 ```
 
 ## 🧠 How It Works
