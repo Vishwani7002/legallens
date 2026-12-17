@@ -7,8 +7,8 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-RAG%20%7C%20Embeddings-0f4c5c)
-![Formats](https://img.shields.io/badge/Supports-PDF%20%7C%20DOCX%20%7C%20TXT-orange)
-![Tests](https://img.shields.io/badge/tests-passing-brightgreen)
+![Formats](https://img.shields.io/badge/Supports-PDF%20%7C%20DOCX%20%7C%20TXT-white)
+![Tests](https://img.shields.io/badge/tests-passing-white)
 
 </div>
 
@@ -88,21 +88,6 @@ legallens/
 └── requirements.txt
 ```
 
-## 📂 Sample Documents
-
-Try these from the `samples/` folder:
-
-| File | Shows |
-|---|---|
-| `nda_balanced.txt` | 🟢 A fair mutual NDA (low risk) |
-| `nda_one_sided.txt` | 🔴 A predatory NDA (unlimited liability, perpetual secrecy, waived rights) |
-| `employment_agreement.txt` / `.docx` | 🟠 Non-compete, IP assignment, short notice |
-| `service_agreement.txt` / `.pdf` | 🟠 Auto-renewal, high late fees (PDF has 2 pages) |
-| `rental_v1.txt` + `rental_v2.txt` | 🔄 A lease and its changed version, for **Compare** |
-
-**Questions to try:** *"How long does confidentiality last?"* · *"What notice does the employer need to give?"* ·
-*"What is the late fee?"* · *"Can the contract renew automatically?"*
-
 ## 🛠️ Customize
 
 Risk and clause detection are driven by simple tables, so you can extend them without touching the logic:
@@ -110,14 +95,6 @@ Risk and clause detection are driven by simple tables, so you can extend them wi
 - Add a risky pattern: append to `RISKS` in `app/nlp.py`
 - Add a clause type: add an entry to `CLAUSES` in `app/nlp.py`
 - Change the AI model: set `LEGALLENS_MODEL`
-
-## 🗺️ Roadmap
-
-- [ ] OCR for scanned documents
-- [ ] Persistent storage (database + FAISS / Chroma / pgvector)
-- [ ] Export analysis as PDF report
-- [ ] Multi-language support
-- [ ] User accounts and saved document history
 
 ## 🧰 Tech Stack
 
