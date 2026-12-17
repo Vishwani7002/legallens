@@ -1,4 +1,3 @@
-"""Compare two documents: sentence diff, key-value changes, clause coverage, risk deltas."""
 import difflib, html
 from .parser import sentences
 from .rag import llm
