@@ -88,18 +88,6 @@ legallens/
 └── requirements.txt
 ```
 
-## 🔌 API
-
-Interactive docs are available at **http://localhost:8000/docs** while the server runs.
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| `POST` | `/api/upload` | Upload a document and get the full analysis |
-| `GET` | `/api/docs/{id}` | Fetch a document's analysis again |
-| `POST` | `/api/docs/{id}/ask` | Ask a question (`{"question": "..."}`) and get answer plus sources |
-| `POST` | `/api/compare` | Compare two documents (`{"a": id, "b": id}`) |
-| `GET` | `/api/health` | Server status |
-
 ## 📂 Sample Documents
 
 Try these from the `samples/` folder:
@@ -123,13 +111,6 @@ Risk and clause detection are driven by simple tables, so you can extend them wi
 - Add a clause type: add an entry to `CLAUSES` in `app/nlp.py`
 - Change the AI model: set `LEGALLENS_MODEL`
 
-## ⚠️ Limitations
-
-- Scanned PDFs (images) need OCR first, for example with `ocrmypdf`
-- Documents are stored in memory and are lost when the server restarts
-- Risk flags are rule-based heuristics, not a legal opinion
-- Tested mainly on English-language agreements
-
 ## 🗺️ Roadmap
 
 - [ ] OCR for scanned documents
@@ -147,7 +128,5 @@ Risk and clause detection are driven by simple tables, so you can extend them wi
 ---
 
 <div align="center">
-
-Made to make legal documents less scary. 💙
 
 </div>
