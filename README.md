@@ -8,7 +8,6 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-RAG%20%7C%20Embeddings-0f4c5c)
 ![Formats](https://img.shields.io/badge/Supports-PDF%20%7C%20DOCX%20%7C%20TXT-white)
-![Tests](https://img.shields.io/badge/tests-passing-white)
 
 </div>
 
